@@ -6,7 +6,7 @@ services:
     container_name: mcp-nutrs
     restart: unless-stopped
     ports:
-      - "3101:3101"
+      - "127.0.0.1:3101:3101"
     dns:
       - 8.8.8.8
       - 1.1.1.1
